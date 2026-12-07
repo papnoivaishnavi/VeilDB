@@ -7,7 +7,7 @@
 **Protect sensitive database information with intelligent PII detection, role-based access control, and dynamic data masking.**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://veildb.streamlit.app/)
-[![Devpost Submission](https://img.shields.io/badge/Devpost-Submission-003E54?logo=devpost&logoColor=white)](https://devpost.com/software/veildb)
+[![Devpost Submission](https://img.shields.io/badge/Devpost-Submission-003E54?logo=devpost&logoColor=white)](https://devpost.com/software/veildb)(https://youtube.com/shorts/ZPTF27c5_q0?si=hJxtTzf-1XaZHli1)
 [![Demo Video](https://img.shields.io/badge/Demo_Video-YouTube-FF0000?logo=youtube&logoColor=white)](https://youtu.be/rtrbTFoVNe4)
 [![DataNova 2026](https://img.shields.io/badge/DataNova-2026-F2A65A)](https://datanova-2026-global-data-thon.devpost.com/)
 [![Track](https://img.shields.io/badge/Track-Cybersecurity_%26_Fraud_Detection-A84A0C)](https://datanova-2026-global-data-thon.devpost.com/)
