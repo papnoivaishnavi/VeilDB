@@ -4,6 +4,8 @@
 
 ### Schema Inspection and Role-Aware PII Masking for SQL Queries
 
+https://youtu.be/iPd68S_g6DE
+
 **Protect sensitive database information with intelligent PII detection, role-based access control, and dynamic data masking.**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://veildb.streamlit.app/)
